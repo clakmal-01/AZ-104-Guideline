@@ -115,7 +115,7 @@ $ethan |
     Format-List DisplayName, UserPrincipalName,
                 JobTitle, Id
 
-Wait-ForScreenshot
+#Wait-ForScreenshot
 
 Write-Host '=== STEP 2: INVITE OLIVIA ===' `
     -ForegroundColor Cyan
@@ -139,7 +139,7 @@ Get-MgUser -UserId $olivia.Id `
     Format-List DisplayName, Mail, UserType,
                 ExternalUserState
 
-Wait-ForScreenshot
+#Wait-ForScreenshot
 
 Write-Host '=== STEP 3: GROUP AND MEMBERS ===' `
     -ForegroundColor Cyan
@@ -217,7 +217,7 @@ Get-AzRoleAssignment @role |
     Format-List DisplayName, RoleDefinitionName,
                 ObjectType, Scope
 
-Wait-ForScreenshot
+#Wait-ForScreenshot
 
 Write-Host '=== DONE ===' -ForegroundColor Green
 if ($ethanCreated) {
